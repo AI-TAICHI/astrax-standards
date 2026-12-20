@@ -1,0 +1,665 @@
+{
+ "CFDocument": {
+  "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+  "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070",
+  "creator": "ASTRAX",
+  "publisher": "ASTRAX",
+  "title": "Space Environment Skill Standard（SESS）宇宙環境スキル標準 第0.5版（案）",
+  "description": "ASTRAX のスキル標準「Space Environment Skill Standard（SESS）宇宙環境スキル標準 第0.5版（案）」（案）。",
+  "version": "0.5",
+  "adoptionStatus": "Draft",
+  "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+  "language": "ja",
+  "subject": [
+   "USCF",
+   "SESS",
+   "宇宙環境スキル標準"
+  ]
+ },
+ "CFItems": [
+  {
+   "identifier": "55544012-ef68-4bb7-b7c7-659445aefd02",
+   "uri": "https://standards.astrax.space/55544012-ef68-4bb7-b7c7-659445aefd02",
+   "humanCodingScheme": "SESS.COM.001",
+   "fullStatement": "民間宇宙活動（宇宙体験・サービス・ミッション）で大切な安全・倫理・社会的責任の要点を、例を挙げて説明できる。",
+   "CFItemType": "Competency",
+   "CFItemTypeURI": {
+    "title": "Competency",
+    "identifier": "a6a4ff23-2bfa-4e3c-a300-aa974b880064",
+    "uri": "https://standards.astrax.space/a6a4ff23-2bfa-4e3c-a300-aa974b880064"
+   },
+   "conceptKeywords": [
+    "KSA.K",
+    "PROF.L1",
+    "EVIDENCE.推定",
+    "AUST.ENV.EARTH",
+    "AUST.ENV.MICROG",
+    "AUST.ENV.LEO",
+    "AUST.ACT.TOURISM",
+    "AUST.ACT.MEDICAL",
+    "AUST.ACT.BUSINESS",
+    "AUST.ROLE.TRAVELER",
+    "AUST.ROLE.CREW",
+    "AUST.ROLE.SUPPORT"
+   ],
+   "language": "ja",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "daa5dbac-d52e-46f6-a449-c65b9f15eb93",
+   "uri": "https://standards.astrax.space/daa5dbac-d52e-46f6-a449-c65b9f15eb93",
+   "humanCodingScheme": "SESS.COM.002",
+   "fullStatement": "宇宙に関わる活動の場面で、決まりと指示に従い、気づいた危険や倫理上の迷いを責任者に伝えてから行動できる。",
+   "CFItemType": "Competency",
+   "CFItemTypeURI": {
+    "title": "Competency",
+    "identifier": "a6a4ff23-2bfa-4e3c-a300-aa974b880064",
+    "uri": "https://standards.astrax.space/a6a4ff23-2bfa-4e3c-a300-aa974b880064"
+   },
+   "conceptKeywords": [
+    "KSA.S",
+    "PROF.L1",
+    "EVIDENCE.推定",
+    "AUST.ENV.EARTH",
+    "AUST.ENV.MICROG",
+    "AUST.ENV.LEO",
+    "AUST.ACT.TOURISM",
+    "AUST.ACT.MEDICAL",
+    "AUST.ACT.BUSINESS",
+    "AUST.ROLE.TRAVELER",
+    "AUST.ROLE.CREW",
+    "AUST.ROLE.SUPPORT"
+   ],
+   "language": "ja",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "5c1ddf81-1811-409d-933d-51afc94a889b",
+   "uri": "https://standards.astrax.space/5c1ddf81-1811-409d-933d-51afc94a889b",
+   "humanCodingScheme": "SESS.ENV.001",
+   "fullStatement": "宇宙船の中の「無重力」は、重力が無いからではなく、宇宙船と中の人が一緒に落ち続ける（自由落下）ことで生じる状態であることを説明し、天体の表面の重力の大きさ（地球を1として月は約1/6、火星は約1/3）と、体や体重計にかかる力（重さの感じ方。自由落下中はほぼ0、打上げ時の加速中は大きくなり、値は機体・飛行段階・座る向きで変わる。講義では約3Gを例にする）を区別できる。重力が小さいことと空気が無いこと（真空）は別であることも説明できる。",
+   "CFItemType": "Competency",
+   "CFItemTypeURI": {
+    "title": "Competency",
+    "identifier": "a6a4ff23-2bfa-4e3c-a300-aa974b880064",
+    "uri": "https://standards.astrax.space/a6a4ff23-2bfa-4e3c-a300-aa974b880064"
+   },
+   "conceptKeywords": [
+    "KSA.K",
+    "PROF.L2",
+    "EVIDENCE.実施記録あり",
+    "AUST.ENV.EARTH",
+    "AUST.ENV.ORBIT",
+    "AUST.ENV.MICROG",
+    "AUST.ENV.MOON",
+    "AUST.ENV.MARS",
+    "AUST.ACT.EDUCATION",
+    "AUST.ACT.LIVING",
+    "AUST.ACT.RESEARCH",
+    "AUST.ROLE.RESIDENT",
+    "AUST.ROLE.TRAVELER"
+   ],
+   "language": "ja",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "3827a3ff-7dad-46dd-9a48-f92f93fae18e",
+   "uri": "https://standards.astrax.space/3827a3ff-7dad-46dd-9a48-f92f93fae18e",
+   "humanCodingScheme": "SESS.ENV.002",
+   "fullStatement": "自分のいる場所を家から地球・月・太陽系へと広げてとらえ、地球が宇宙の星のひとつであること、月（重力が地球の約1/6）や太陽系の惑星の名前と特徴を説明できる。",
+   "CFItemType": "Competency",
+   "CFItemTypeURI": {
+    "title": "Competency",
+    "identifier": "a6a4ff23-2bfa-4e3c-a300-aa974b880064",
+    "uri": "https://standards.astrax.space/a6a4ff23-2bfa-4e3c-a300-aa974b880064"
+   },
+   "conceptKeywords": [
+    "KSA.K",
+    "PROF.L1",
+    "EVIDENCE.実施記録あり",
+    "AUST.ENV.EARTH",
+    "AUST.ENV.MOON",
+    "AUST.ENV.MARS",
+    "AUST.ENV.DEEP",
+    "AUST.ACT.EDUCATION",
+    "AUST.ROLE.TRAVELER"
+   ],
+   "language": "ja",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "aa81e09f-472f-4fa2-9fdc-9a183b8e027a",
+   "uri": "https://standards.astrax.space/aa81e09f-472f-4fa2-9fdc-9a183b8e027a",
+   "humanCodingScheme": "SESS.ENV.003",
+   "fullStatement": "シャボン玉の実験のような身近な実験を行い、宇宙（無重力）で行われた同じ実験と比べて、重力の存在や影響を観察できる。",
+   "CFItemType": "Competency",
+   "CFItemTypeURI": {
+    "title": "Competency",
+    "identifier": "a6a4ff23-2bfa-4e3c-a300-aa974b880064",
+    "uri": "https://standards.astrax.space/a6a4ff23-2bfa-4e3c-a300-aa974b880064"
+   },
+   "conceptKeywords": [
+    "KSA.S",
+    "PROF.L2",
+    "EVIDENCE.実施記録あり",
+    "AUST.ENV.EARTH",
+    "AUST.ENV.ORBIT",
+    "AUST.ACT.EDUCATION",
+    "AUST.ACT.RESEARCH",
+    "AUST.ROLE.RESEARCHER"
+   ],
+   "language": "ja",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "efab699f-0e70-43f9-bbe4-78fedc64f7e5",
+   "uri": "https://standards.astrax.space/efab699f-0e70-43f9-bbe4-78fedc64f7e5",
+   "humanCodingScheme": "SESS.ENV.004",
+   "fullStatement": "月や火星の重力、空気の有無、細かい砂などの違いから、人の移動、物の動き、競技のルールがどう変わるかを考えられる。",
+   "CFItemType": "Competency",
+   "CFItemTypeURI": {
+    "title": "Competency",
+    "identifier": "a6a4ff23-2bfa-4e3c-a300-aa974b880064",
+    "uri": "https://standards.astrax.space/a6a4ff23-2bfa-4e3c-a300-aa974b880064"
+   },
+   "conceptKeywords": [
+    "KSA.S",
+    "PROF.L2",
+    "EVIDENCE.実施記録あり",
+    "AUST.ENV.MOON",
+    "AUST.ENV.MARS",
+    "AUST.ACT.ENTERTAINMENT",
+    "AUST.ACT.EDUCATION",
+    "AUST.ROLE.RESIDENT",
+    "AUST.ROLE.GUIDE"
+   ],
+   "language": "ja",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "4c8b86e3-3314-449c-b50c-ac9d9682b54d",
+   "uri": "https://standards.astrax.space/4c8b86e3-3314-449c-b50c-ac9d9682b54d",
+   "humanCodingScheme": "SESS.ENV.005",
+   "fullStatement": "飛行機、弾道飛行、宇宙ステーション（地上約400km）では飛ぶ高さが大きく違うことと、流れ星やオーロラが光る高さには幅があること（オーロラには宇宙ステーションの高さ付近まで広がるものもある）を説明できる。",
+   "CFItemType": "Competency",
+   "CFItemTypeURI": {
+    "title": "Competency",
+    "identifier": "a6a4ff23-2bfa-4e3c-a300-aa974b880064",
+    "uri": "https://standards.astrax.space/a6a4ff23-2bfa-4e3c-a300-aa974b880064"
+   },
+   "conceptKeywords": [
+    "KSA.K",
+    "PROF.L2",
+    "EVIDENCE.実施記録あり",
+    "AUST.ENV.STRATO",
+    "AUST.ENV.ORBIT",
+    "AUST.ACT.EDUCATION",
+    "AUST.ACT.TOURISM",
+    "AUST.ROLE.GUIDE",
+    "AUST.ROLE.TRAVELER"
+   ],
+   "language": "ja",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "f21ad36c-e84c-440a-b339-f1cc8bce77eb",
+   "uri": "https://standards.astrax.space/f21ad36c-e84c-440a-b339-f1cc8bce77eb",
+   "humanCodingScheme": "SESS.LIV.001",
+   "fullStatement": "宇宙飛行士の宇宙での生活（宇宙食、トイレ、寝ること、着る服）と、宇宙飛行の準備について、地上との違いを知る。",
+   "CFItemType": "Competency",
+   "CFItemTypeURI": {
+    "title": "Competency",
+    "identifier": "a6a4ff23-2bfa-4e3c-a300-aa974b880064",
+    "uri": "https://standards.astrax.space/a6a4ff23-2bfa-4e3c-a300-aa974b880064"
+   },
+   "conceptKeywords": [
+    "KSA.K",
+    "PROF.L1",
+    "EVIDENCE.実施記録あり",
+    "AUST.ENV.ORBIT",
+    "AUST.ACT.LIVING",
+    "AUST.ACT.EDUCATION",
+    "AUST.ROLE.RESIDENT",
+    "AUST.ROLE.TRAVELER"
+   ],
+   "language": "ja",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "ab1528b8-4500-44ab-b829-4488fe0c6df3",
+   "uri": "https://standards.astrax.space/ab1528b8-4500-44ab-b829-4488fe0c6df3",
+   "humanCodingScheme": "SESS.SVC.001",
+   "fullStatement": "月や火星の環境（大気・温度差・重力など）を踏まえて、宇宙と地球の両方で使える商品・サービスに必要な条件を考えることができる。",
+   "CFItemType": "Competency",
+   "CFItemTypeURI": {
+    "title": "Competency",
+    "identifier": "a6a4ff23-2bfa-4e3c-a300-aa974b880064",
+    "uri": "https://standards.astrax.space/a6a4ff23-2bfa-4e3c-a300-aa974b880064"
+   },
+   "conceptKeywords": [
+    "KSA.S",
+    "PROF.L2",
+    "EVIDENCE.実施記録あり",
+    "AUST.ENV.MOON",
+    "AUST.ENV.MARS",
+    "AUST.ENV.ORBIT",
+    "AUST.ACT.LIVING",
+    "AUST.ACT.BUSINESS",
+    "AUST.ROLE.RESIDENT",
+    "AUST.ROLE.ENTREPRENEUR"
+   ],
+   "language": "ja",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  }
+ ],
+ "CFAssociations": [
+  {
+   "identifier": "10f717c5-e036-4b8d-9717-24a107979b75",
+   "uri": "https://standards.astrax.space/10f717c5-e036-4b8d-9717-24a107979b75",
+   "associationType": "isChildOf",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "originNodeURI": {
+    "title": "SESS.COM.001",
+    "identifier": "55544012-ef68-4bb7-b7c7-659445aefd02",
+    "uri": "https://standards.astrax.space/55544012-ef68-4bb7-b7c7-659445aefd02"
+   },
+   "destinationNodeURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   },
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "916b2779-b37c-4699-940e-ace4d7b88300",
+   "uri": "https://standards.astrax.space/916b2779-b37c-4699-940e-ace4d7b88300",
+   "associationType": "exactMatchOf",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "originNodeURI": {
+    "title": "SESS.COM.001",
+    "identifier": "55544012-ef68-4bb7-b7c7-659445aefd02",
+    "uri": "https://standards.astrax.space/55544012-ef68-4bb7-b7c7-659445aefd02"
+   },
+   "destinationNodeURI": {
+    "title": "CAP.COM.011",
+    "identifier": "1ff8d9f9-e922-46bd-9f17-27b6ad278a6b",
+    "uri": "https://standards.astrax.space/1ff8d9f9-e922-46bd-9f17-27b6ad278a6b",
+    "targetType": "Capability"
+   },
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "1d6dd3bf-22f6-4994-a44f-750f257a0adf",
+   "uri": "https://standards.astrax.space/1d6dd3bf-22f6-4994-a44f-750f257a0adf",
+   "associationType": "isChildOf",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "originNodeURI": {
+    "title": "SESS.COM.002",
+    "identifier": "daa5dbac-d52e-46f6-a449-c65b9f15eb93",
+    "uri": "https://standards.astrax.space/daa5dbac-d52e-46f6-a449-c65b9f15eb93"
+   },
+   "destinationNodeURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   },
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "20c080d7-694e-47d1-954e-824c2ef83609",
+   "uri": "https://standards.astrax.space/20c080d7-694e-47d1-954e-824c2ef83609",
+   "associationType": "exactMatchOf",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "originNodeURI": {
+    "title": "SESS.COM.002",
+    "identifier": "daa5dbac-d52e-46f6-a449-c65b9f15eb93",
+    "uri": "https://standards.astrax.space/daa5dbac-d52e-46f6-a449-c65b9f15eb93"
+   },
+   "destinationNodeURI": {
+    "title": "CAP.COM.020",
+    "identifier": "bf20588c-7ff3-4760-9afe-b9f10423c1c0",
+    "uri": "https://standards.astrax.space/bf20588c-7ff3-4760-9afe-b9f10423c1c0",
+    "targetType": "Capability"
+   },
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "0db2a51c-f9a0-4242-970c-fa270511a46a",
+   "uri": "https://standards.astrax.space/0db2a51c-f9a0-4242-970c-fa270511a46a",
+   "associationType": "isChildOf",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "originNodeURI": {
+    "title": "SESS.ENV.001",
+    "identifier": "5c1ddf81-1811-409d-933d-51afc94a889b",
+    "uri": "https://standards.astrax.space/5c1ddf81-1811-409d-933d-51afc94a889b"
+   },
+   "destinationNodeURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   },
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "332e94c7-9117-4481-a4a0-a1a2e1eb853b",
+   "uri": "https://standards.astrax.space/332e94c7-9117-4481-a4a0-a1a2e1eb853b",
+   "associationType": "exactMatchOf",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "originNodeURI": {
+    "title": "SESS.ENV.001",
+    "identifier": "5c1ddf81-1811-409d-933d-51afc94a889b",
+    "uri": "https://standards.astrax.space/5c1ddf81-1811-409d-933d-51afc94a889b"
+   },
+   "destinationNodeURI": {
+    "title": "CAP.ENV.001",
+    "identifier": "5d88d7d4-976c-41fb-8538-242a0c6e1548",
+    "uri": "https://standards.astrax.space/5d88d7d4-976c-41fb-8538-242a0c6e1548",
+    "targetType": "Capability"
+   },
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "09e4b974-6b53-4b19-a6ed-26ef6e7c6d33",
+   "uri": "https://standards.astrax.space/09e4b974-6b53-4b19-a6ed-26ef6e7c6d33",
+   "associationType": "isChildOf",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "originNodeURI": {
+    "title": "SESS.ENV.002",
+    "identifier": "3827a3ff-7dad-46dd-9a48-f92f93fae18e",
+    "uri": "https://standards.astrax.space/3827a3ff-7dad-46dd-9a48-f92f93fae18e"
+   },
+   "destinationNodeURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   },
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "00eac13e-035a-4fd4-b882-eb605ba0bdc0",
+   "uri": "https://standards.astrax.space/00eac13e-035a-4fd4-b882-eb605ba0bdc0",
+   "associationType": "exactMatchOf",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "originNodeURI": {
+    "title": "SESS.ENV.002",
+    "identifier": "3827a3ff-7dad-46dd-9a48-f92f93fae18e",
+    "uri": "https://standards.astrax.space/3827a3ff-7dad-46dd-9a48-f92f93fae18e"
+   },
+   "destinationNodeURI": {
+    "title": "CAP.ENV.004",
+    "identifier": "5d5b20c0-74e8-4995-b760-a5379638a9c3",
+    "uri": "https://standards.astrax.space/5d5b20c0-74e8-4995-b760-a5379638a9c3",
+    "targetType": "Capability"
+   },
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "e1bcc89e-d4f6-4fad-b601-a25a0be2005d",
+   "uri": "https://standards.astrax.space/e1bcc89e-d4f6-4fad-b601-a25a0be2005d",
+   "associationType": "isChildOf",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "originNodeURI": {
+    "title": "SESS.ENV.003",
+    "identifier": "aa81e09f-472f-4fa2-9fdc-9a183b8e027a",
+    "uri": "https://standards.astrax.space/aa81e09f-472f-4fa2-9fdc-9a183b8e027a"
+   },
+   "destinationNodeURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   },
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "f10aef5d-f1f5-4920-8983-a47ce525b6b3",
+   "uri": "https://standards.astrax.space/f10aef5d-f1f5-4920-8983-a47ce525b6b3",
+   "associationType": "exactMatchOf",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "originNodeURI": {
+    "title": "SESS.ENV.003",
+    "identifier": "aa81e09f-472f-4fa2-9fdc-9a183b8e027a",
+    "uri": "https://standards.astrax.space/aa81e09f-472f-4fa2-9fdc-9a183b8e027a"
+   },
+   "destinationNodeURI": {
+    "title": "CAP.ENV.005",
+    "identifier": "06102a93-61b9-4f0b-ba38-a1589f0c9adb",
+    "uri": "https://standards.astrax.space/06102a93-61b9-4f0b-ba38-a1589f0c9adb",
+    "targetType": "Capability"
+   },
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "8a018ab3-1b05-4459-aff0-0a90784627e4",
+   "uri": "https://standards.astrax.space/8a018ab3-1b05-4459-aff0-0a90784627e4",
+   "associationType": "isChildOf",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "originNodeURI": {
+    "title": "SESS.ENV.004",
+    "identifier": "efab699f-0e70-43f9-bbe4-78fedc64f7e5",
+    "uri": "https://standards.astrax.space/efab699f-0e70-43f9-bbe4-78fedc64f7e5"
+   },
+   "destinationNodeURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   },
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "bc29190b-52e1-4747-9f16-18bfc7846f8f",
+   "uri": "https://standards.astrax.space/bc29190b-52e1-4747-9f16-18bfc7846f8f",
+   "associationType": "exactMatchOf",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "originNodeURI": {
+    "title": "SESS.ENV.004",
+    "identifier": "efab699f-0e70-43f9-bbe4-78fedc64f7e5",
+    "uri": "https://standards.astrax.space/efab699f-0e70-43f9-bbe4-78fedc64f7e5"
+   },
+   "destinationNodeURI": {
+    "title": "CAP.ENV.006",
+    "identifier": "bfc74c43-f78a-4754-b39f-eaaae036cfe5",
+    "uri": "https://standards.astrax.space/bfc74c43-f78a-4754-b39f-eaaae036cfe5",
+    "targetType": "Capability"
+   },
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "77ec45e6-f9d3-4cf5-87d4-c9710a6bf67a",
+   "uri": "https://standards.astrax.space/77ec45e6-f9d3-4cf5-87d4-c9710a6bf67a",
+   "associationType": "isChildOf",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "originNodeURI": {
+    "title": "SESS.ENV.005",
+    "identifier": "4c8b86e3-3314-449c-b50c-ac9d9682b54d",
+    "uri": "https://standards.astrax.space/4c8b86e3-3314-449c-b50c-ac9d9682b54d"
+   },
+   "destinationNodeURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   },
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "2d0c5103-8938-4508-95d8-9d8770d6f92b",
+   "uri": "https://standards.astrax.space/2d0c5103-8938-4508-95d8-9d8770d6f92b",
+   "associationType": "exactMatchOf",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "originNodeURI": {
+    "title": "SESS.ENV.005",
+    "identifier": "4c8b86e3-3314-449c-b50c-ac9d9682b54d",
+    "uri": "https://standards.astrax.space/4c8b86e3-3314-449c-b50c-ac9d9682b54d"
+   },
+   "destinationNodeURI": {
+    "title": "CAP.ENV.007",
+    "identifier": "8f40e428-462c-4f41-bba3-a0e85c6bec2d",
+    "uri": "https://standards.astrax.space/8f40e428-462c-4f41-bba3-a0e85c6bec2d",
+    "targetType": "Capability"
+   },
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "d92a5a6c-e8b6-443d-8b82-81e87e291a2c",
+   "uri": "https://standards.astrax.space/d92a5a6c-e8b6-443d-8b82-81e87e291a2c",
+   "associationType": "isChildOf",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "originNodeURI": {
+    "title": "SESS.LIV.001",
+    "identifier": "f21ad36c-e84c-440a-b339-f1cc8bce77eb",
+    "uri": "https://standards.astrax.space/f21ad36c-e84c-440a-b339-f1cc8bce77eb"
+   },
+   "destinationNodeURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   },
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "a79e9e0d-1c0b-4a3f-9668-a353cdac171d",
+   "uri": "https://standards.astrax.space/a79e9e0d-1c0b-4a3f-9668-a353cdac171d",
+   "associationType": "exactMatchOf",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "originNodeURI": {
+    "title": "SESS.LIV.001",
+    "identifier": "f21ad36c-e84c-440a-b339-f1cc8bce77eb",
+    "uri": "https://standards.astrax.space/f21ad36c-e84c-440a-b339-f1cc8bce77eb"
+   },
+   "destinationNodeURI": {
+    "title": "CAP.LIV.006",
+    "identifier": "78834282-d26a-476a-a2aa-87d2fa98e150",
+    "uri": "https://standards.astrax.space/78834282-d26a-476a-a2aa-87d2fa98e150",
+    "targetType": "Capability"
+   },
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "ef079bd6-bef7-40a0-8c4a-f21070d6d2b2",
+   "uri": "https://standards.astrax.space/ef079bd6-bef7-40a0-8c4a-f21070d6d2b2",
+   "associationType": "isChildOf",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "originNodeURI": {
+    "title": "SESS.SVC.001",
+    "identifier": "ab1528b8-4500-44ab-b829-4488fe0c6df3",
+    "uri": "https://standards.astrax.space/ab1528b8-4500-44ab-b829-4488fe0c6df3"
+   },
+   "destinationNodeURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   },
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  },
+  {
+   "identifier": "7854495b-286f-4a9b-a45a-232564a76900",
+   "uri": "https://standards.astrax.space/7854495b-286f-4a9b-a45a-232564a76900",
+   "associationType": "exactMatchOf",
+   "lastChangeDateTime": "2026-12-21T00:00:00+09:00",
+   "originNodeURI": {
+    "title": "SESS.SVC.001",
+    "identifier": "ab1528b8-4500-44ab-b829-4488fe0c6df3",
+    "uri": "https://standards.astrax.space/ab1528b8-4500-44ab-b829-4488fe0c6df3"
+   },
+   "destinationNodeURI": {
+    "title": "CAP.SVC.006",
+    "identifier": "d5a73d3c-7a78-43d5-9819-b63f708d9b8a",
+    "uri": "https://standards.astrax.space/d5a73d3c-7a78-43d5-9819-b63f708d9b8a",
+    "targetType": "Capability"
+   },
+   "CFDocumentURI": {
+    "identifier": "2fc314a0-8ba1-4074-87f3-20768ef66070",
+    "uri": "https://standards.astrax.space/2fc314a0-8ba1-4074-87f3-20768ef66070"
+   }
+  }
+ ],
+ "CFDefinitions": {
+  "CFItemTypes": [
+   {
+    "identifier": "a6a4ff23-2bfa-4e3c-a300-aa974b880064",
+    "uri": "https://standards.astrax.space/a6a4ff23-2bfa-4e3c-a300-aa974b880064",
+    "title": "Competency",
+    "description": "標準の能力項目",
+    "hierarchyCode": "Competency",
+    "lastChangeDateTime": "2026-12-21T00:00:00+09:00"
+   }
+  ]
+ }
+}
