@@ -4,8 +4,8 @@
   "uri": "https://standards.astrax.space/94747df8-fc69-482f-bd4a-f452233ec56e",
   "creator": "ASTRAX",
   "publisher": "ASTRAX",
-  "title": "クルーズ船内の宇宙特別講演（VIK）",
-  "description": "ASTRAX の講座の CASE「クルーズ船内の宇宙特別講演（VIK）」（案）。",
+  "title": "バイキング・エデン船内 宇宙特別講演（VIK）",
+  "description": "ASTRAX の講座の CASE「バイキング・エデン船内 宇宙特別講演（VIK）」（案）。",
   "version": "1.0",
   "adoptionStatus": "Draft",
   "lastChangeDateTime": "2026-10-01T00:00:00+09:00",
@@ -21,7 +21,7 @@
    "identifier": "680b1322-999f-4983-81fc-bcd314676763",
    "uri": "https://standards.astrax.space/680b1322-999f-4983-81fc-bcd314676763",
    "humanCodingScheme": "VIK.SER.01",
-   "fullStatement": "シリーズA「民間宇宙時代への扉：技術革新と人類の新たな冒険」。全8回版と、内容を統合した全4回版がある。",
+   "fullStatement": "シリーズA「民間宇宙時代への扉：技術革新と人類の新たな冒険」。2025年1月の東南アジアクルーズでは全8回版、2025年2〜6月の10クルーズでは内容を統合した全4回版で実施（計48回）。一部のリリースでは「民間宇宙旅行時代への扉」の表記。",
    "CFItemType": "Series",
    "CFItemTypeURI": {
     "identifier": "d300d449-60e5-4d01-a976-72084856d17a",
@@ -41,7 +41,7 @@
    "identifier": "c12dbbce-3947-40e3-83e8-a736e83e6ce3",
    "uri": "https://standards.astrax.space/c12dbbce-3947-40e3-83e8-a736e83e6ce3",
    "humanCodingScheme": "VIK.SER.02",
-   "fullStatement": "シリーズB「ユニバーサル時代の到来 − 民間宇宙革命が創る近未来」。全4回版。座談会を加えた回もある。",
+   "fullStatement": "シリーズB「ユニバーサル時代の到来 − 民間宇宙革命が創る近未来」。2025年11〜12月の2クルーズと2026年3月の1クルーズで全4回版を実施（計12回）。2026年3月のクルーズでは座談会「特別講師との集い」も1回実施。",
    "CFItemType": "Series",
    "CFItemTypeURI": {
     "identifier": "d300d449-60e5-4d01-a976-72084856d17a",
@@ -61,7 +61,7 @@
    "identifier": "0f26667e-262f-49da-a438-92305b6e27db",
    "uri": "https://standards.astrax.space/0f26667e-262f-49da-a438-92305b6e27db",
    "humanCodingScheme": "VIK.SER.03",
-   "fullStatement": "シリーズC「民間宇宙旅行時代の到来 地球人から未来人へのパスポート」。全8回版。構成はシリーズAの8回版を土台に、演題と事例を更新したもの。",
+   "fullStatement": "シリーズC「民間宇宙旅行時代の到来 地球人から未来人へのパスポート」。2026年1〜2月のグランドアジアクルーズ2026で全8回版を実施（計8回）。構成はシリーズAの8回版を土台に、演題と事例を更新したもの。",
    "CFItemType": "Series",
    "CFItemTypeURI": {
     "identifier": "d300d449-60e5-4d01-a976-72084856d17a",
@@ -341,7 +341,7 @@
    "identifier": "128615ba-9517-4fa6-8a46-252334ac9943",
    "uri": "https://standards.astrax.space/128615ba-9517-4fa6-8a46-252334ac9943",
    "humanCodingScheme": "VIK.B.05",
-   "fullStatement": "【座談会（講演回数に含めない）】講演とは別に行う、質疑中心のフリーディスカッション。便宜上シリーズBに置く。",
+   "fullStatement": "【座談会（講演回数に含めない）】2026年3月のクルーズ中に行ったフリーディスカッション。宇宙旅行・無重力体験の値段、滞在時間、気圧、宇宙ゴミ、安全性、日本人初の宇宙飛行などの質問が出た。シリーズBの第3クルーズ中の開催のため便宜上シリーズBに置く。",
    "CFItemType": "Session",
    "CFItemTypeURI": {
     "identifier": "cc54df88-50f4-44c5-8efa-b43c13fbe858",
