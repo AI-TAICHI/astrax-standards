@@ -323,7 +323,7 @@
    "identifier": "4a5ccefc-6756-4d6d-a9f6-2178719b26c8",
    "uri": "https://standards.astrax.space/4a5ccefc-6756-4d6d-a9f6-2178719b26c8",
    "humanCodingScheme": "ACAD.CRS.07",
-   "fullStatement": "月面シティ開拓者養成コース：ASTRAX 月面シティ開拓者のメンバーとして、ASTRAX ブランドの月の土地の記念の証（月の土地の所有権・利用権・将来の開発の権利を与えるものではない）の活用方法や、代理店としての事業展開を学ぶ。",
+   "fullStatement": "月面シティ開拓者養成コース：ASTRAX 月面シティ開拓者のメンバーとして、ASTRAX ブランドの月の土地の活用方法や、代理店としての事業展開を学ぶ。",
    "CFItemType": "Course",
    "CFItemTypeURI": {
     "identifier": "ae233ca9-f721-45bb-a5b7-114995cb1b67",
@@ -875,7 +875,7 @@
    "identifier": "c4448af5-80e8-48e4-b341-beb0e06444dc",
    "uri": "https://standards.astrax.space/c4448af5-80e8-48e4-b341-beb0e06444dc",
    "humanCodingScheme": "ACAD.SES.216",
-   "fullStatement": "【(16) ASTRAX代理店システム】宇宙旅行・無重力飛行・月の土地の記念の証（月の土地の所有権・利用権・将来の開発の権利を与えるものではない）を、企業や店の商品・サービスとして扱う方法、販売ツールの使い方、ASTRAX 代理店になるためのノウハウ。",
+   "fullStatement": "【(16) ASTRAX代理店システム】宇宙旅行・無重力飛行・月の土地を、企業や店の商品・サービスとして売る方法、販売ツールの使い方、ASTRAX 代理店になるためのノウハウ。",
    "CFItemType": "Session",
    "CFItemTypeURI": {
     "identifier": "5bd972ec-9aeb-4f2d-8edc-d417887b2d4a",
@@ -2430,7 +2430,7 @@
    "identifier": "27f9ec3c-a9a0-4b99-b898-fae4fcc34ff5",
    "uri": "https://standards.astrax.space/27f9ec3c-a9a0-4b99-b898-fae4fcc34ff5",
    "humanCodingScheme": "ACAD.BIZ.03",
-   "fullStatement": "ASTRAX 月面シティのビジネスコミュニティ・レジデンスクラブと、Lunar Embassy 社の月の土地の関係、位置付け・使い方・注意事項を説明できる。会員であることは月の土地の所有権・利用権・将来の開発の権利を与えるものではないと伝えられる。",
+   "fullStatement": "ASTRAX 月面シティのビジネスコミュニティ・レジデンスクラブと、Lunar Embassy 社の月の土地の関係、位置付け・使い方・注意事項を説明できる。",
    "CFItemType": "Competency",
    "CFItemTypeURI": {
     "identifier": "ddbf6892-39ff-4ca3-a8da-07662c2cf375",
@@ -2492,7 +2492,7 @@
    "identifier": "10addb87-8214-4ff2-b25d-2c36a58801b6",
    "uri": "https://standards.astrax.space/10addb87-8214-4ff2-b25d-2c36a58801b6",
    "humanCodingScheme": "ACAD.BIZ.04",
-   "fullStatement": "宇宙旅行・無重力飛行・月の土地の記念の証（月の土地の所有権・利用権・将来の開発の権利を与えるものではない）を自社や店の商品・サービスとして扱う方法と、販売ツールの使い方、ASTRAX 代理店としての役割（無理に売らず、きちんと説明する）を説明できる。",
+   "fullStatement": "宇宙旅行・無重力飛行・月の土地を自社や店の商品・サービスとして売る方法と、販売ツールの使い方、ASTRAX 代理店としての役割（無理に売らず、きちんと説明する）を説明できる。",
    "CFItemType": "Competency",
    "CFItemTypeURI": {
     "identifier": "ddbf6892-39ff-4ca3-a8da-07662c2cf375",
@@ -3649,7 +3649,7 @@
    "identifier": "6f2806b9-26b1-4690-858f-269266fac668",
    "uri": "https://standards.astrax.space/6f2806b9-26b1-4690-858f-269266fac668",
    "humanCodingScheme": "ACAD.BIZ.12",
-   "fullStatement": "月面の住所の書き方や既存の月の商品・サービスの事例をふまえ、ASTRAX 月面シティのメンバーシップと月の土地の記念の証を題材にした新しい商品・サービス（利用権や開発の権利になるとは説明しない）を開発できる。",
+   "fullStatement": "月面の住所の書き方や既存の月の商品・サービスの事例をふまえ、ASTRAX 月面シティのメンバーシップと月の土地を使った新しい商品・サービスを開発できる。",
    "CFItemType": "Competency",
    "CFItemTypeURI": {
     "identifier": "ddbf6892-39ff-4ca3-a8da-07662c2cf375",
@@ -3662,7 +3662,7 @@
     "identifier": "428f0cec-e01d-4a7a-ad7e-2395f5876a9f",
     "uri": "https://standards.astrax.space/428f0cec-e01d-4a7a-ad7e-2395f5876a9f"
    },
-   "abbreviatedStatement": "月の土地の記念の証で新しい商品を作る",
+   "abbreviatedStatement": "月の土地で新しい商品を作る",
    "conceptKeywords": [
     "KSA:S",
     "ENV:MOON",
