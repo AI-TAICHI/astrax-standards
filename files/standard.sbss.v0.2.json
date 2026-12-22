@@ -1027,7 +1027,7 @@
    "identifier": "00ee501d-340b-4b57-95f6-0f1cf170ef30",
    "uri": "https://standards.astrax.space/00ee501d-340b-4b57-95f6-0f1cf170ef30",
    "humanCodingScheme": "SBSS.BIZ.003",
-   "fullStatement": "月の土地が販売されている仕組み（販売会社、販売会社が説明する宇宙条約の解釈、単位）を説明し、権利書は記念の証であって、月の土地の所有権・利用権・将来の開発の権利を与えるものとは扱わないことを伝えられる。",
+   "fullStatement": "月の土地が販売されている仕組み（販売会社、宇宙条約の解釈、単位）を説明できる。",
    "CFItemType": "Competency",
    "CFItemTypeURI": {
     "title": "Competency",
@@ -1141,7 +1141,7 @@
    "identifier": "18714b9c-bb9c-48f0-a0eb-0550a0af366c",
    "uri": "https://standards.astrax.space/18714b9c-bb9c-48f0-a0eb-0550a0af366c",
    "humanCodingScheme": "SBSS.BIZ.007",
-   "fullStatement": "月面シティのビジネスコミュニティ・レジデンスクラブの位置付け・使い方・注意事項を説明し、会員であることは月面の土地の所有権・利用権・将来の開発の権利を与えるものとは扱わないことを伝えられる。",
+   "fullStatement": "月面シティのビジネスコミュニティ・レジデンスクラブの位置付け・使い方・注意事項を説明できる。",
    "CFItemType": "Competency",
    "CFItemTypeURI": {
     "title": "Competency",
